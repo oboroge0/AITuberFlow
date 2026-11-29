@@ -3,12 +3,12 @@
   "owner": "oboroge0",
   "repo": "AITuberFlow",
   "visibility": "public",
-  "generatedAt": "2026-11-28T11:05:59.211Z",
+  "generatedAt": "2026-11-29T11:13:02.669Z",
   "stats": {
     "total": 1007,
-    "day": 30,
-    "week": 40,
-    "month": 191
+    "day": 0,
+    "week": 37,
+    "month": 189
   },
   "partial": {
     "day": false,
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 365,
-    "count": 189,
+    "count": 190,
     "firstDate": "2026-05-24",
-    "lastDate": "2026-11-28",
+    "lastDate": "2026-11-29",
     "series": {
       "2026-05-24": 387,
       "2026-05-25": 387,
@@ -209,7 +209,8 @@
       "2026-11-25": 971,
       "2026-11-26": 976,
       "2026-11-27": 977,
-      "2026-11-28": 1007
+      "2026-11-28": 1007,
+      "2026-11-29": 1007
     }
   },
   "profile": {
